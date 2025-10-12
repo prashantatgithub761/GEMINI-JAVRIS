@@ -1,0 +1,17 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+pydantic==2.8.2
+SQLAlchemy==2.0.31
+python-dotenv==1.0.1
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.25.0
+Jinja2==3.1.4
+
+# Clients
+requests==2.32.3
+
+# Voice (optional)
+SpeechRecognition==3.10.4
+PyAudio==0.2.14; platform_system == "Windows"
+PyAudio==0.2.14; platform_system != "Windows"
+pyttsx3==2.90
